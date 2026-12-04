@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="sv">
+<!--Använt attributet ovan för att ange webbsidans huvudsakliga språk till svenska-->
+  <head>
+    <meta charset="UTF-8">
+   <!--Använt teckenuppsättningen ovan för att inkludera de flesta tecken, i detta fall svenska tecken-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!--Använt meta-elementet ovan för att anpassa webbsidan till användarens enhet-->
+    <title>Recept | Sju sorters kakor!</title>
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!--Adderat link elementen för att länka stilmallen-->
+  </head>
+  <body class="page" id="start">
+    <!-- Adderat class-attribut för att applicera CSS-stil-->
+    <nav class="head-nav">
+        <ul>
+          <li><a href="#start" title="Till start">Start</a></li>
+          <li><a href="#receptmeny" title="Till receptmenyn">Sju kakors meny</a></li>
+          <li><a href="#recept" title="Till recepten">Recept</a></li>
+          <li><a href="#om-webb" title="Till information om webbplatsen">Om webbplatsen</a></li>
+          <li><a href="#kontakt" title="Till kontaktuppgifter">Kontakt</a></li>
+        </ul>
+    </nav>
+   <!--Adderat ytterligare en navigation högst upp webbsidan med länkar till respektive sektion-->
+    <header class="page-header">
+   <!--Använt <header> för att skapa ett sidhuvud som introducerar sidan och dess innehåll-->
+      <h1>Recept på sju sorters kakor!</h1>
+     <!--Använt <h1> för sidans huvudrubrik-->
+      <div class="hero">
+        <figure>
+          <img src="bilder/ingredienser_opt.jpg"
+               alt="Tre ägg, smör i en skål, mjöl i ett bakmått samt utspritt över bordet tillsammans med en kökshandduk och en kavel" 
+               height="460" width="600">
+            <figcaption>Bild hämtad från Unsplash.</figcaption>
+        </figure>
+        <p>Att bjuda på sju sorters kakor är en klassisk svensk fikatradition och syftar på det minsta antalet kaksorter som etiketten tidigare föreskrev att kakfatet ska innehålla. 
+           Tanken är att erbjuda ett varierat urval av småkakor så att det finns något för olika smaker: spröda, mjuka, chokladiga, kryddiga och fruktiga kakor. 
+           Utöver småkakorna serveras även vetebröd och tårta. 
+           Traditionen förknippas ofta med kafferep och högtider men passar lika bra till vardagsfika eller kalas och har funnits sedan 1800-talet.</p>
+      </div>
+      <!--Grupperar introduktionsbilden och introduktionstexten med div för att styla och placera dem tillsammans i CSS-->
+        <nav class="recipe-nav" id="receptmeny">
+       <!--Använt <nav> för att samla navigeringslänkarna till respektive recept och möjliggöra att enkelt klicka sig vidare till det recept användaren vill se-->
+        <h2>På den här sidan finns recept på sju småkakor att prova på:</h2>  
+        <ul>
+            <li>
+              <a href="#drommar" title="Direkt till receptet">
+                  <img src="bilder/drommar_opt.jpg" alt="">
+                  <span>Drömmar</span></a>
+            </li>
+            <li>
+              <a href="#finska-pinnar" title="Direkt till receptet">
+                <img src="bilder/mandlar_opt.jpg" alt="">
+                <span>Finska pinnar</span></a>
+            </li>
+            <li>
+              <a href="#hallongrottor" title="Direkt till receptet">
+                <img src="bilder/hallongrottor_opt.jpg" alt="">
+                <span>Hallongrottor</span></a>
+            </li>
+            <li>
+              <a href="#kolasnittar" title="Direkt till receptet">
+                <img src="bilder/kolasnittar_opt.jpg" alt="">
+                <span>Kolasnittar</span></a>
+            </li>
+            <li>
+              <a href="#schackrutor" title="Direkt till receptet">
+                <img src="bilder/dark-dough_opt.jpg" alt="">
+                <span>Schackrutor</span></a>
+            </li>
+            <li>
+              <a href="#vaniljgrottor" title="Direkt till receptet">
+                <img src="bilder/vaniljgrottor_opt.jpg" alt="">
+                <span>Vaniljgrottor</span></a>
+            </li>
+            <li>
+              <a href="#kladdkakesnittar" title="Direkt till receptet">
+                <img src="bilder/kladdkakesnittar_opt.jpg" alt="">
+                <span>Kladdkakesnittar</span></a>
+            </li>
+           <!--Använt intern ankarlänk (<a>) för att navigera ner snabbt till respektive recept & title-attribut för förtydligande till genvägen när muspekaren hålls över den.-->
+          </ul>
+        </nav>
+    </header>
+    <main class="main-background" id="recept">
+   <!--Använt <main> för att markera det huvudsakliga innehållet på sidan-->
+    <!--Här börjar receptet för drömmar med bild, text, ingredienser och instruktioner, samt alla andra recept-->
+      <section class="recipe-section">
+     <!--Använt <section> för att dela in webbsidan i ett tematiskt avsnitt eftersom alla recept har samma tema-->
+      <h2>Våra sju kakrecept</h2>
+     <!--Använt <h2> som rubrik till <section> som presenterar alla kakrecept på webbsidan-->
+        <article class="recipe-card" id="drommar">
+       <!--Använt <article> för att dela in sektionen i separata receptkort eftersom varje recept är fristående innehåll och id-attributet för att kunna länka direkt till respektive recept från <nav>-->
+          <h3>Drömmar</h3>
+        <!--Använt <h3> för receptets första rubrik-->
+          <div class="recipe-intro">
+            <div class="recipe-info">
+              <p class="recipe-desc">
+                Drömmar är mycket spröda småkakor med mild vaniljsmak som är lätta att baka. 
+                Hjorthornssalt gör att kakorna får sin karakteristiskt porösa och ljuvligt frasiga konsistens.</p> 
+               <!--Använt <p> för receptets brödtext-->
+              <p class="amount">Antal kakor: ca 40-50 st</p>
+            </div>
+            <figure>
+           <!--Använt <figure> för att gruppera bild och bildtext-->
+              <img src="bilder/drommar_opt.jpg" 
+                   alt="Färdiga ljusbeiga runda drömmar på bakplåtspapper" 
+                   height="350" width="520"> 
+              <figcaption>Bild hämtad från Pexels.</figcaption>
+             <!--Använt <figcaption> för bildtext-->
+            </figure>
+          </div>
+          <div class="recipe-content">
+            <div>
+              <h4>Ingredienser:</h4>
+            <!--Använt <h4> för receptets underrubriker-->
+                <ul>
+              <!--Använt <ul> för en osorterad punktlista utan ordning som prioritet-->
+                  <li><label><input type="checkbox"> 100 g smör</label></li>
+                 <!--Använt <label> och <input> för att skapa checkboxar framför varje ingrediens-->
+                  <li><label><input type="checkbox"> 3 dl strösocker</label></li>
+                  <li><label><input type="checkbox"> 1 dl rapsolja</label></li>
+                  <li><label><input type="checkbox"> 2 tsk vaniljsocker</label></li>
+                  <li><label><input type="checkbox"> 1 tsk hjorthornssalt</label></li>
+                  <li><label><input type="checkbox"> 4 dl vetemjöl</label></li>
+                </ul>
+            </div>
+            <div>
+              <h4>Gör så här:</h4>
+                <ol>
+              <!--Använt <ol> för en sorterad lista med siffror pga att ha ordningen i listan som prioritet-->
+                  <li><label><input type="checkbox"> Sätt ugnen på 150 °C.</label></li>
+                 <!--Använt <label> och <input> för att skapa checkboxar framför varje instruktion-->
+                  <li><label><input type="checkbox"> Rör smör och socker mjukt.</label></li>
+                  <li><label><input type="checkbox"> Tillsätt oljan, lite i taget, under vispning.</label></li>
+                  <li><label><input type="checkbox"> Blanda vaniljsocker och hjorthornssalt med lite av mjölet och rör ned blandningen i smeten. Tillsätt sedan resten av mjölet.</label></li>
+                  <li><label><input type="checkbox"> Rulla små bollar av degen och lägg dem på plåtar med bakplåtspapper.</label></li>
+                  <li><label><input type="checkbox"> Grädda mitt i ugnen i cirka 15-20 minuter och låt kallna på plåten.</label></li>
+                </ol>
+            </div>     
+          </div>
+         <!--Använt div för att gruppera innehållet i varje recept-->
+        </article>
+    <!--Här börjar receptet för finska pinnar, samma semantiska struktur som första receptet, med en extra <ul> och adderad <h5> för mindre underrubrik och för att tydliggöra receptets innehåll-->
+        <article class="recipe-card" id="finska-pinnar">
+          <h3>Finska pinnar</h3>
+          <div class="recipe-intro"> 
+            <div class="recipe-info">
+              <p class="recipe-desc">
+                Finska pinnar är spröda mördegskakor med mandel och pärlsocker på toppen. 
+                Trots namnet är de en välkänd klassiker på svenska kakfat.</p>
+              <p class="amount">Antal kakor: ca 60 st</p>
+            </div>
+            <figure>
+              <img src="bilder/mandlar_opt.jpg" 
+                   alt="En liten vit skål med bruna mandlar i" 
+                   height="350" width="600"> 
+              <figcaption>Bild hämtad från Pexels.</figcaption>
+            </figure>
+          </div>
+          <div class="recipe-content">
+            <div>
+              <h4>Ingredienser:</h4>
+                <ul>
+                  <li><label><input type="checkbox"> 200 g smör</label></li>
+                  <li><label><input type="checkbox"> 1 dl strösocker</label></li>
+                  <li><label><input type="checkbox"> 4,5 dl vetemjöl</label></li>
+                  <li><label><input type="checkbox"> 1 tsk vaniljsocker</label></li>
+                  <li><label><input type="checkbox"> 1 dl mandelmjöl</label></li>
+                  <li><label><input type="checkbox"> 1 äggvita</label></li>
+                </ul>
+                <h5>Garnering:</h5>
+               <!--Använt <h5> för alla recepts mindre rubriker under <h4> rubrikerna-->
+                  <ul>
+                    <li><label><input type="checkbox"> Ca 1 dl hackad sötmandel</label></li>
+                    <li><label><input type="checkbox"> 2 msk pärlsocker</label></li>
+                  </ul>
+            </div>
+            <div>
+              <h4>Gör så här:</h4>
+                <ol>
+                  <li><label><input type="checkbox"> Sätt ugnen på 175 °C.</label></li>
+                  <li><label><input type="checkbox"> Blanda mandel, mjöl och socker och arbeta ihop med tärnat smör till en deg. Låt vila i kylskåp ca 30 minuter.</label></li>
+                  <li><label><input type="checkbox"> Dela degen i 8 delar och rulla varje del till en 30 cm lång längd.</label></li>
+                  <li><label><input type="checkbox"> Lägg längderna på en plåt med bakplåtspapper.</label></li>
+                  <li><label><input type="checkbox"> Vispa upp äggvitan lätt och pensla längderna.</label></li>
+                  <li><label><input type="checkbox"> Strö över hackad mandel och pärlsocker och dela längderna i ca 4 cm långa bitar. Sära bitarna lite så att de inte fastnar i varandra.</label></li>
+                  <li><label><input type="checkbox"> Grädda mitt i ugnen i cirka 10-12 minuter.</label></li>
+                </ol>
+            </div>
+          </div>
+        </article>        
+    <!--Här börjar receptet för hallongrottor, samma semantiska struktur som första receptet-->
+        <article class="recipe-card" id="hallongrottor">
+          <h3>Hallongrottor</h3>
+          <div class="recipe-intro">
+            <div class="recipe-info">
+              <p class="recipe-desc">
+                Hallongrottor är mördegskakor med en liten grop fylld med ljuvlig hallonsylt. 
+                De är både enkla att baka och uppskattade på kakfatet.</p>
+              <p class="amount">Antal kakor: ca 20-24 st</p>
+            </div>
+            <figure>
+              <img src="bilder/hallongrottor_opt.jpg" 
+                   alt="Färdiga beiga hallongrottor i vita kakformar staplade på ett vitt tårtfat" 
+                   height="350" width="500">
+              <figcaption>AI-genererad bild hämtad från ChatGPT.</figcaption>
+            </figure>
+          </div>
+          <div class="recipe-content">
+            <div>
+              <h4>Ingredienser:</h4>
+                <ul>
+                  <li><label><input type="checkbox"> 200 g smör eller margarin</label></li>
+                  <li><label><input type="checkbox"> 1 dl strösocker</label></li>
+                  <li><label><input type="checkbox"> 2 tsk vaniljsocker</label></li>
+                  <li><label><input type="checkbox"> 4,5 dl vetemjöl</label></li>
+                  <li><label><input type="checkbox"> 1 tsk bakpulver</label></li>
+                  <li><label><input type="checkbox"> 1 dl fast hallonsylt</label></li>
+                </ul>
+            </div>
+            <div>
+              <h4>Gör så här:</h4>
+                <ol>
+                  <li><label><input type="checkbox"> Sätt ugnen på 200 °C.</label></li>
+                  <li><label><input type="checkbox"> Arbeta snabbt ihop smör, socker, vaniljsocker, vetemjöl och bakpulver till en deg. Gärna i matberedare.</label></li>
+                  <li><label><input type="checkbox"> Rulla degen till små bollar och lägg dem i små kakformar ca 5 cm i diameter.</label></li>
+                  <li><label><input type="checkbox"> Gör en grop i varje kaka med ett finger eller skaftet på en sked.</label></li>
+                  <li><label><input type="checkbox"> Fyll groparna med hallonsylt.</label></li>
+                  <li><label><input type="checkbox"> Grädda i cirka 12-15 minuter och låt sedan svalna på galler.</label></li>
+                </ol>
+            </div>
+          </div>
+        </article> 
+    <!--Här börjar receptet för kolasnittar, samma semantiska struktur som första receptet-->
+        <article class="recipe-card" id="kolasnittar">
+          <h3>Kolasnittar</h3>
+          <div class="recipe-intro">
+            <div class="recipe-info">
+              <p class="recipe-desc">
+                Kolasnittar är avlånga lite sega småkakor med smak av sirap och vanilj. 
+                De skärs i sneda bitar direkt när de kommer ut ur ugnen.</p>
+              <p class="amount">Antal kakor: ca 20 st</p>
+            </div>
+            <figure>
+              <img src="bilder/kolasnittar_opt.jpg" 
+                   alt="Färdiga ljusbruna kolasnittar staplade på ett vitt tårtfat" 
+                   height="350" width="500">
+              <figcaption>AI-genererad bild hämtad från ChatGPT.</figcaption>
+            </figure>
+          </div>
+          <div class="recipe-content">
+            <div>
+              <h4>Ingredienser:</h4>
+                <ul>
+                  <li><label><input type="checkbox"> 100 g smör</label></li>
+                  <li><label><input type="checkbox"> 1 dl strösocker</label></li>
+                  <li><label><input type="checkbox"> 2 msk mörk sirap</label></li>
+                  <li><label><input type="checkbox"> 2,5 dl vetemjöl</label></li>
+                  <li><label><input type="checkbox"> 1 tsk bakpulver</label></li>
+                  <li><label><input type="checkbox"> 1 tsk vaniljsocker</label></li>
+                </ul>
+            </div>
+            <div>
+              <h4>Gör så här:</h4>
+                <ol>
+                  <li><label><input type="checkbox"> Sätt ugnen på 175 °C.</label></li>
+                  <li><label><input type="checkbox"> Rör smör, socker och sirap mjukt.</label></li>
+                  <li><label><input type="checkbox"> Blanda vetemjöl, bakpulver och vaniljsocker. Arbeta sedan ihop med smörsmeten till en deg.</label></li>
+                  <li><label><input type="checkbox"> Dela degen i två delar och rulla dem till längder ca 40 cm långa.</label></li>
+                  <li><label><input type="checkbox"> Lägg längderna på en plåt med bakplåtspapper och platta till dem.</label></li>
+                  <li><label><input type="checkbox"> Grädda mitt i ugnen cirka 12 minuter.</label></li>
+                  <li><label><input type="checkbox"> Låt kakorna svalna något och skär längderna i sneda bitar medan de fortfarande är varma.</label></li>
+                </ol>
+            </div>
+          </div>
+        </article>            
+    <!--Här börjar receptet för schackrutor, samma semantiska struktur som första receptet-->
+        <article class="recipe-card" id="schackrutor">
+          <h3>Schackrutor</h3>
+          <div class="recipe-intro">
+            <div class="recipe-info">
+              <p class="recipe-desc">
+                Schackrutor är klassiska småkakor med ett dekorativt rutmönster av ljus och chokladsmakande mördeg. 
+                Kakorna blir spröda och ser mycket läckra ut på kakfatet. 
+                De imponerar med sitt utseende men är väldigt enkla att baka.</p>
+              <p class="amount">Antal kakor: ca 50 st</p>
+            </div>
+            <figure>
+              <img src="bilder/dark-dough_opt.jpg" 
+                   alt="Person som knådar mörk deg för schackrutorna" 
+                   height="350" width="500">
+              <figcaption>Bild hämtad från Pexels.</figcaption>
+            </figure>
+          </div>
+          <div class="recipe-content">
+            <div>
+              <h4>Ingredienser:</h4>
+                <ul>
+                  <li><label><input type="checkbox"> 200 g osaltat smör</label></li>
+                  <li><label><input type="checkbox"> 1 dl strösocker</label></li>
+                  <li><label><input type="checkbox"> 4,5 dl vetemjöl</label></li>
+                  <li><label><input type="checkbox"> <strong>Ljus deg:</strong> 2 tsk vaniljsocker</label></li>
+                  <li><label><input type="checkbox"> <strong>Mörk deg:</strong> 2 msk kakao</label></li>
+                </ul>
+            </div>
+            <div>
+              <h4>Gör så här:</h4>
+                <ol>
+                  <li><label><input type="checkbox"> Ta fram smöret så att det hinner bli rumsvarmt.</label></li>
+                  <li><label><input type="checkbox"> Vispa ihop smör och socker till en jämn smet.</label></li>
+                  <li><label><input type="checkbox"> Tillsätt vetemjöl, lite i taget, och fortsätt röra tills det blir stora smulor.</label></li>
+                  <li><label><input type="checkbox"> Dela degen i två lika stora delar.</label></li>
+                  <li><label><input type="checkbox"> Arbeta in kakaon i den ena delen och vaniljsocker i den andra så att du får en ljus och en mörk deg.</label></li>
+                  <li><label><input type="checkbox"> Dela degarna i två delar så du får två ljusa och två mörka delar.</label></li>
+                  <li><label><input type="checkbox"> Rulla ut till längder och tryck till dem mot bakbordet så längderna får platta kanter. Lägg dem tätt ihop, med två ovanpå de andra så de bildar ett litet schackmönster.</label></li>
+                  <li><label><input type="checkbox"> Låt vila i kylen 1-2 timmar.</label></li>
+                  <li><label><input type="checkbox"> Sätt ugnen på 200 °C.</label></li>
+                  <li><label><input type="checkbox"> Ta fram längden och skär ca 3-4 mm tjocka skivor.</label></li>
+                  <li><label><input type="checkbox"> Lägg kakorna på en plåt med bakplåtspapper och grädda mitt i ugnen i ca 8-10 minuter.</label></li>
+                </ol>
+            </div>
+          </div>
+        </article>
+    <!--Här börjar receptet för vaniljgrottor, samma semantiska struktur som första receptet, med fler <ul>, <ol> och <h5> för mindre underrubriker för att tydliggöra receptets innehåll-->
+      <!--Receptkälla: Köket.se, Vaniljgrottor, https://www.koket.se/vaniljgrottor-->
+        <article class="recipe-card" id="vaniljgrottor">
+          <h3>Vaniljgrottor</h3>
+          <div class="recipe-intro">
+            <div class="recipe-info">
+              <p class="recipe-desc">
+                Dessa små mördegskakor har en spröd och smörig konsistens med en len, krämig fyllning av vanilj. 
+                Kombinationen av den frasiga degen och den söta vaniljkrämen gör dem till en riktig favorit på kakfatet. 
+                Perfekta att bjuda på till fikat!</p>
+               <!--Både text och bild ovan är AI-genererad med ChatGPT utifrån originalet i receptet-->
+              <p class="amount">Antal kakor: ca 12-15 st</p>
+            </div>
+            <figure>
+              <img src="bilder/vaniljgrottor_opt.jpg" 
+                   alt="Färdiga beiga vaniljgrottor staplade på ett vitt och guldigt fat" 
+                   height="350" width="500">
+              <figcaption>AI-genererad bild hämtad från ChatGPT.</figcaption>
+            </figure>
+          </div>
+          <div class="recipe-content">
+            <div>
+              <h4>Ingredienser:</h4>
+                <h5>Mördeg:</h5>
+                  <ul>
+                    <li><label><input type="checkbox"> 200 g smör, kallt</label></li>
+                    <li><label><input type="checkbox"> 1 dl strösocker</label></li>
+                    <li><label><input type="checkbox"> 4,5 dl vetemjöl</label></li>
+                    <li><label><input type="checkbox"> 0,5 msk vatten</label></li>
+                    <li><label><input type="checkbox"> 1 tsk bakpulver</label></li>
+                    <li><label><input type="checkbox"> 1 msk vaniljsocker</label></li>
+                  </ul>
+                <h5>Vaniljkräm:</h5>
+                  <ul>
+                    <li><label><input type="checkbox"> 2 dl mjölk</label></li>
+                    <li><label><input type="checkbox"> 2 dl grädde</label></li>
+                    <li><label><input type="checkbox"> 1 tsk vaniljpaste (eller 1 vaniljstång)</label></li>
+                    <li><label><input type="checkbox"> 3 äggulor</label></li>
+                    <li><label><input type="checkbox"> 0,75 dl strösocker</label></li>
+                    <li><label><input type="checkbox"> 2,5 msk majsstärkelse</label></li>
+                    <li><label><input type="checkbox"> 20 g smör</label></li>
+                  </ul>
+            </div>
+            <div>
+              <h4>Gör så här:</h4>
+                <h5>Mördeg:</h5>
+                  <ol>
+                    <li><label><input type="checkbox"> Sätt ugnen på 175 grader varmluft.</label></li>
+                    <li><label><input type="checkbox"> Skär smöret till mördegen i kuber och lägg i en matberedare. Tillsätt de torra ingredienserna till mördegen och mixa snabbt samman till en smulig massa.</label></li>
+                    <li><label><input type="checkbox"> Häll upp den smuliga massan på ett bakbord och arbeta snabbt ihop degen för hand. Lägg degen i en plastpåse, platta till och lägg i kylen i ca 30 minuter.</label></li>
+                  </ol>
+                <h5>Vaniljkräm:</h5>
+                  <ol>
+                    <li><label><input type="checkbox"> Värm upp mjölk, grädde och vanilj i en kastrull.</label></li>
+                    <li><label><input type="checkbox"> Blanda ihop äggulor, strösocker och majsstärkelse i en skål.</label></li>
+                    <li><label><input type="checkbox"> Häll den varma gräddmjölken i äggblandningen under konstant omrörning. Häll direkt tillbaka blandningen i kastrullen.</label></li>
+                    <li><label><input type="checkbox"> Värm blandningen på låg till medelvärme under konstant omrörning. Det får inte koka! Värm tills det blivit krämigt och du ser spår av vispen i krämen.</label></li>
+                    <li><label><input type="checkbox"> Tillsätt smöret och rör runt tills det smält.</label></li>
+                    <li><label><input type="checkbox"> Häll över krämen i en skål. Plasta krämen så att plastfolien ligger direkt mot krämen.</label></li>
+                    <li><label><input type="checkbox"> Låt svalna helt i kylen.</label></li>
+                  </ol>
+                <h5>Montering:</h5>
+                  <ol>
+                    <li><label><input type="checkbox"> Ta ut mördegen från kylen, rulla degen till bollar och lägg i valfria formar.</label></li>
+                    <li><label><input type="checkbox"> Tryck ett hål i mitten och spritsa i vaniljkräm. Här kan man även fylla halva med hallonsylt om man önskar.</label></li>
+                    <li><label><input type="checkbox"> Grädda kakorna mitt i ugnen tills de är gyllenbruna. Tiden varierar beroende på storlek, men för normalstora kakor är ca 10-12 minuter lagom.</label></li>
+                    <li><label><input type="checkbox"> Låt kakorna svalna helt innan du knackar ur dem från sina formar.</label></li>
+                    <li><label><input type="checkbox"> Pudra eventuellt florsocker över innan servering.</label></li>
+                  </ol>
+            </div>
+          </div>
+        </article>
+    <!--Här börjar receptet för kladdkakesnittar, samma semantiska struktur som första receptet-->
+      <!--Receptkälla: Köket.se, Kladdkakesnittar, https://www.koket.se/kladdkakesnittar-->
+        <article class="recipe-card" id="kladdkakesnittar">
+          <h3>Kladdkakesnittar</h3>
+          <div class="recipe-intro">
+            <div class="recipe-info">
+              <p class="recipe-desc">
+                Kladdkakesnittar kombinerar den klassiska snittens form med kladdkakans härligt sega och mjuka konsistens. 
+                De har en fyllig chokladsmak och en lätt spröd yta som tillsammans skapar en ljuvlig kombination. 
+                En perfekt liten kaka för alla chokladälskare och ett gott tillskott till fikastunden!</p>
+               <!--Både text och bild ovan är AI-genererad med ChatGPT utifrån originalet i receptet-->
+              <p class="amount">Antal kakor: ca 12-14 st</p>
+            </div>
+            <figure>
+              <img src="bilder/kladdkakesnittar_opt.jpg" 
+                   alt="Färdiga mörkbruna kladdkakesnittar staplade på ett vitt och grönt mönstrat fat" 
+                   height="350" width="500">
+              <figcaption>AI-genererad bild hämtad från ChatGPT.</figcaption>
+            </figure>
+          </div>
+          <div class="recipe-content">
+            <div>
+              <h4>Ingredienser:</h4>
+                <ul>
+                  <li><label><input type="checkbox"> 100 g mörk choklad (70%)</label></li>
+                  <li><label><input type="checkbox"> 100 g smör</label></li>
+                  <li><label><input type="checkbox"> 1 dl Dansukker Svensk Ljus Sirap</label></li>
+                  <li><label><input type="checkbox"> 2 dl Dansukker Svenskt Strösocker</label></li>
+                  <li><label><input type="checkbox"> 2 tsk Dansukker Vaniljsocker</label></li>
+                  <li><label><input type="checkbox"> 0,5 dl kakao</label></li>
+                  <li><label><input type="checkbox"> 2,5 dl vetemjöl</label></li>
+                  <li><label><input type="checkbox"> 2 ägg</label></li>
+                  <li><label><input type="checkbox"> 1 dl Dansukker Svenskt Pärlsocker</label></li>
+                </ul>
+            </div>
+            <div>
+              <h4>Gör så här:</h4>
+                <ol>
+                  <li><label><input type="checkbox"> Hacka chokladen och lägg i en bunke.</label></li>
+                  <li><label><input type="checkbox"> Smält smöret i en kastrull och häll över chokladen. Rör till en jämn smet.</label></li>
+                  <li><label><input type="checkbox"> Tillsätt sirap, strösocker, vaniljsocker, kakao och mjöl.</label></li>
+                  <li><label><input type="checkbox"> Tillsätt ägg och rör till en jämn smet. Häll över smeten till en bunke och låt den svalna och stelna lite i kyl i 30-40 min.</label></li>
+                  <li><label><input type="checkbox"> Sätt ugnen på 175°C.</label></li>
+                  <li><label><input type="checkbox"> Bre ut smeten på en mindre bakplåtsklädd plåt eller form, smeten behöver vara ca 0,5 cm hög.</label></li>
+                  <li><label><input type="checkbox"> Strö över pärlsocker och tryck till lite lätt så att dem fastnar.</label></li>
+                  <li><label><input type="checkbox"> Grädda i mitten av ugnen ca 10 minuter, de ska vara kladdiga i mitten. Ställ direkt in i kylen och låt svalna ca 15 min.</label></li>
+                  <li><label><input type="checkbox"> Skär upp kakan i snittar och servera.</label></li>
+                </ol>
+            </div>
+          </div>
+        </article>
+      </section>
+      <section class="about" id="om-webb">
+        <h2>Om webbplatsen</h2>
+          <p>Texten om sju sorters kakor är en kombination av text skapad av ChatGPT, text från svenska Wikipedia och har därefter bearbetats.
+             De första fem receptens text och innehåll är en kombination hittade på Ica.se och ChatGPT och har därefter bearbetats. 
+             De sista två recepten är hämtade från Köket.se, med undantag för brödtexterna som är AI-genererade med ChatGPT.
+             Bakgrundsbilden är hämtad från <a href="https://unsplash.com/photos/cream-wallpaper-with-floral-pattern-CaZ6AZ_p5L0" target="_blank" rel="noopener">Unsplash</a>.</p>
+          <p>Webbplatsen är skapad av en student i digital design vid Högskolan Kristianstad.</p>
+      </section>
+    </main>
+    <footer class="contact" id="kontakt">
+      <h2>Kontakt</h2>
+     <!--Använt <h2> för en ny rubrik i sidfoten-->
+        <div class="contact-row">
+          <div class="newsletter">
+            <h3>Nyhetsbrev</h3>
+            <form action="#" method="post">
+              <div class="newsletter-content">
+                <p class="newsletter-text">
+                  Anmäl dig till nyhetsbrevet här för att upptäcka mer av de klassiska svenska mattraditionerna! 
+                  Allt ifrån bakning och matlagning till dukning och bjudning.</p>
+                <div class="newsletter-field">
+                  <label for="nyhetsbrev-epost">E-postadress</label>
+                  <input type="email" id="nyhetsbrev-epost" name="email" autocomplete="email" placeholder="din@epost.se" required>
+                  <button type="submit" class="newsletter-button">Anmäl</button>
+                </div>
+              </div>
+            </form>    
+          </div>
+          <div class="social">
+            <p class="social-text">
+              Följ oss gärna i sociala medier för mer inspiration, eller mejla oss om du har frågor, tips eller önskemål!</p>
+            <div class="icons">
+              <i class="fa-regular fa-envelope" title="Till mail"></i>
+              <i class="fa-brands fa-square-facebook" title="Till Facebook"></i>
+              <i class="fa-brands fa-instagram" title="Till Instagram"></i>
+            </div>
+          </div>
+        </div>
+        <p class="copyright">&copy; 2026 Recept | Sju sorters kakor</p>
+    </footer>
+   <!--Använt <footer> för att samla information om webbsidan-->
+  </body>
+</html>
